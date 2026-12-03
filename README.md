@@ -1,8 +1,8 @@
- Meu Bolso
+# Meu Bolso
 
 Sistema web de controle financeiro pessoal, feito para o Trabalho Final de Desenvolvimento Web III (IFSudeste MG, Campus Muriaé).
 
-Integrantes: ANA CLARA FONTES
+**Integrantes:** ANA CLARA FONTES
 
 O usuário registra receitas e despesas, organiza por categorias e acompanha o saldo de cada mês.
 
@@ -48,4 +48,10 @@ O front fica em http://localhost:5173. O endereço da API está no arquivo `.env
 | POST | /api/logout | Logout |
 | GET/POST | /api/categorias | Listar e criar categorias |
 | GET/PUT/DELETE | /api/categorias/{id} | Ver, editar e excluir categoria |
-| GET/POST | /api/lancamentos | Listar (com
+| GET/POST | /api/lancamentos | Listar (com filtros) e criar lançamentos |
+| GET | /api/lancamentos/resumo | Receitas, despesas e saldo do mês |
+| GET/PUT/DELETE | /api/lancamentos/{id} | Ver, editar e excluir lançamento |
+
+## Rotas do front
+
+/login, /cadastro, /lancamentos, /lancamentos/novo, /lancamentos/:id/editar e /categorias. As rotas internas exigem login.
